@@ -8,4 +8,6 @@
 
 ### [[📶 WiFi Connectivity|WiFi-Connectivity]]
 
+### [[💽 USB CD ROM|USB-CD-ROM]] 
+
 ### [[❓ FAQ|FAQ]]
